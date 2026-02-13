@@ -36,7 +36,7 @@ html_page = """
 
 <script>
 function sayYes() {
-    document.body.innerHTML = "<h1>Yayyyy!! 💘🥰<br>You just made my day ❤️</h1>";
+    document.body.innerHTML = "<h1>Yayyyy!! 💘🥰<br>You just made my day ❤️<br> So dinner tomorrow? Sushi or Ramen or anything you want!</h1>";
 }
 
 function moveButton() {
